@@ -73,7 +73,7 @@ const AddBlog = () => {
       return toast.error("Title is required");
     try {
       setLoading(true);
-      const { data } = await axios.post("/api/blog/generate-content", {
+       const { data } = await axios.post("/api/blog/generate-content", {
         prompt: title,
       });
       data.success ? toast.success(data.message) : toast.error(data.message);
