@@ -6,7 +6,7 @@ import { toast } from "react-hot-toast";
 axios.defaults.baseURL = import.meta.env.VITE_BASE_URL;
 
 const AppContext = createContext();
- 
+
 export const AppProvider = ({ children }) => {
   const navigate = useNavigate();
   const [token, setToken] = useState(null);
@@ -28,7 +28,6 @@ export const AppProvider = ({ children }) => {
     if (token) {
       setToken(token);
       axios.defaults.headers.common["Authorization"] = `Bearer ${token}`;
-
     }
   }, []);
 
