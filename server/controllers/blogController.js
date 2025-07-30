@@ -224,7 +224,8 @@ export const generateContent = async (req, res) => {
   try {
     const { prompt } = req.body;
     const content = await main(
-      prompt + "write a blog content for this topic in simple text format"
+      prompt +
+        "write a blog content for this topic in simple text format and dont say here is the blog post just write the content"
     );
     res.status(200).json({
       success: true,
