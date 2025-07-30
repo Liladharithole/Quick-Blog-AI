@@ -73,6 +73,11 @@ const Login = () => {
             >
               Login
             </button>
+            <div className="mt-6 text-center text-sm text-gray-500">
+              <p className="mb-1">Demo Credentials:</p>
+              <p>Email: liladhar@gmail.com</p>
+              <p>Password: Lucky5452%#</p>
+            </div>
           </form>
         </div>
       </div>
